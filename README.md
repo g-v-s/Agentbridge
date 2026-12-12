@@ -1,4 +1,3 @@
-<p align="center"><img src="app/logo.png" width="112" alt="AgentBridge logo"></p>
 
 # AgentBridge
 
