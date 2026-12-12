@@ -29,7 +29,7 @@ profile. Use the tool's hook interface and a real session to verify discovery an
 ## Command line
 
 Use `py -3` on Windows or the full path to a working Python interpreter when launcher
-aliases are unavailable. Use `python3` on macOS and Linux.
+aliases are unavailable.
 
 | Task | Arguments after Python |
 |---|---|
